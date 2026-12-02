@@ -11,10 +11,10 @@
             "Plasma/LookAndFeel"
         ],
         "EnabledByDefault": true,
-        "Description": "Sunshine OS: a dark Windows 11 style in the Sunshine palette (indigo, cream, orange)",
+        "Description": "Original Sunshine OS theme with midnight-indigo panels, sunrise accents, its flower wallpaper, and a restorable desktop layout.",
         "Id": "com.sunshineos.sunshine",
         "License": "GPL-3.0-or-later",
-        "Name": "Sunshine theme",
+        "Name": "Sunshine",
         "Website": "https://github.com/tak0dan/SunshineOS"
     }
 }

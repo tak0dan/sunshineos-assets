@@ -2,10 +2,7 @@
 ColorScheme=SunshineDark
 
 [kdeglobals][KDE]
-widgetStyle=kvantum
-
-[kdeglobals][Icons]
-Theme=breeze-dark
+widgetStyle=Breeze
 
 [kwinrc][org.kde.kdecoration2]
 ButtonsOnLeft=
@@ -19,3 +16,6 @@ name=Sunshine
 [ksplashrc][KSplash]
 Theme=com.sunshineos.sunshine
 Engine=KSplashQML
+
+[Wallpaper]
+Image=Sunshine

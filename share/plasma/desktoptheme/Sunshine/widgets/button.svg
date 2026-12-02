@@ -1,1147 +1,129 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   width="220"
-   height="212"
-   version="1.0"
-   id="svg414"
-   sodipodi:docname="button.svg"
-   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <metadata
-     id="metadata418">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <sodipodi:namedview
-     pagecolor="#2c2f52"
-     bordercolor="#69616b"
-     borderopacity="1"
-     objecttolerance="10"
-     gridtolerance="10"
-     guidetolerance="10"
-     inkscape:pageopacity="0"
-     inkscape:pageshadow="2"
-     inkscape:window-width="1920"
-     inkscape:window-height="1002"
-     id="namedview416"
-     showgrid="true"
-     inkscape:zoom="7.9999999"
-     inkscape:cx="238.125"
-     inkscape:cy="106"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg414"
-     inkscape:snap-bbox="true"
-     inkscape:bbox-nodes="true"
-     inkscape:bbox-paths="true"
-     inkscape:snap-bbox-edge-midpoints="true"
-     inkscape:snap-nodes="false"
-     inkscape:document-rotation="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:showpageshadow="0"
-     inkscape:deskcolor="#2c2f52">
-    <inkscape:grid
-       type="xygrid"
-       id="grid1331" />
-  </sodipodi:namedview>
-  <defs
-     id="defs18">
-    <linearGradient
-       id="b">
-      <stop
-         stop-color="#f4f0eb"
-         offset="0"
-         id="stop2" />
-      <stop
-         stop-color="#f4f0eb"
-         offset="1"
-         id="stop4" />
-      <stop
-         stop-color="#b8b2b0"
-         stop-opacity=".31373"
-         offset="1"
-         id="stop6" />
-    </linearGradient>
-    <linearGradient
-       id="e">
-      <stop
-         stop-color="#9e470d"
-         offset="0"
-         id="stop9" />
-      <stop
-         stop-color="#f08a46"
-         offset="1"
-         id="stop11" />
-    </linearGradient>
-    <style
-       id="current-color-scheme"
-       type="text/css">.ColorScheme-Text {
-        color:#292c4d;
-        stop-color:#292c4d;
-      }
-      .ColorScheme-Background {
-        color:#f4f0eb;
-        stop-color:#f4f0eb;
-      }
-      .ColorScheme-Highlight {
-        color:#ea8846;
-        stop-color:#ea8846;
-      }
-      .ColorScheme-ViewText {
-        color:#292c4d;
-        stop-color:#292c4d;
-      }
-      .ColorScheme-ViewBackground {
-        color:#f4f0eb;
-        stop-color:#f4f0eb;
-      }
-      .ColorScheme-ViewHover {
-        color:#eca779;
-        stop-color:#eca779;
-      }
-      .ColorScheme-ViewFocus{
-        color:#ea8846;
-        stop-color:#ea8846;
-      }
-      .ColorScheme-ButtonText {
-        color:#292c4d;
-        stop-color:#292c4d;
-      }
-      .ColorScheme-ButtonBackground {
-        color:#f4f0eb;
-        stop-color:#f4f0eb;
-      }
-      .ColorScheme-ButtonHover {
-        color:#eca779;
-        stop-color:#eca779;
-      }
-      .ColorScheme-ButtonFocus{
-        color:#ea8846;
-        stop-color:#ea8846;
-      }</style>
-    <linearGradient
-       id="a"
-       x1="216"
-       x2="216"
-       y1="107"
-       y2="110"
-       gradientUnits="userSpaceOnUse"
-       xlink:href="#e" />
-    <linearGradient
-       id="d"
-       x1="160"
-       x2="160"
-       y1="-159"
-       y2="-138"
-       gradientTransform="translate(-879.81 948.58)"
-       gradientUnits="userSpaceOnUse"
-       xlink:href="#b" />
-    <linearGradient
-       id="c"
-       x1="160"
-       x2="160"
-       y1="-159"
-       y2="-138"
-       gradientTransform="translate(-823.81 948.58)"
-       gradientUnits="userSpaceOnUse"
-       xlink:href="#b" />
-  </defs>
-  <rect
-     style="fill:#446838"
-     ry="0"
-     height="3"
-     width="3"
-     y="25"
-     x="91"
-     id="normal-hint-compose-over-border" />
-  <path
-     style="color:#e78646;opacity:0.15;fill:#f4f0eb;stroke-width:0.70710599;fill-opacity:1"
-     inkscape:connector-curvature="0"
-     d="M 110.00003,72.00005 V 96 h 48 V 72.00005 Z"
-     class="ColorScheme-Highlight"
-     id="hover-center" />
-  <g
-     transform="translate(-81.139996,-758.86)"
-     id="hover-topleft"
-     style="opacity:1">
-    <path
-       style="color:#e78646;opacity:0.15;fill:#f4f0eb;stroke-width:1.25000119"
-       d="m 190.14,824.86 c -2.77,0 -5,2.23 -5,5 h 5 z"
-       id="path5201"
-       inkscape:connector-curvature="0" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       d="M 109 65 C 105.676 65 103 67.676 103 71 L 105 71 C 105 68.784 106.784 67 109 67 L 109 65 z "
-       transform="translate(81.139996,758.86)"
-       id="path2151" />
-    <path
-       style="color:#e78646;opacity:0;fill:#f6a56f;stroke-width:1.25;fill-opacity:1"
-       d="M 109 66 C 106.23 66 104 68.23 104 71 L 106 71 C 106 69.338 107.338 68 109 68 L 109 66 z "
-       transform="translate(81.139996,758.86)"
-       id="path10-91" />
-  </g>
-  <g
-     transform="matrix(0.3664122,0,0,0.99999999,40.330411,-758.85996)"
-     id="hover-top"
-     style="opacity:1">
-    <path
-       style="color:#e78646;opacity:0.15;fill:#f4f0eb;fill-opacity:1;stroke-width:1.11803782"
-       inkscape:connector-curvature="0"
-       id="path13-26"
-       d="M 190.14,824.85997 V 829.86 h 131 v -5.00003 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       id="path2149"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237" />
-    <path
-       style="color:#e78646;opacity:0;fill:#f6a56f;stroke-width:0.70711237;fill-opacity:1"
-       inkscape:connector-curvature="0"
-       id="path4403"
-       d="m 190.14,824.85994 v 2.00003 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <use
-     x="0"
-     y="0"
-     xlink:href="#hover-topleft"
-     id="hover-topright"
-     transform="matrix(-1,0,0,1,268,0)"
-     width="100%"
-     height="100%" />
-  <use
-     x="0"
-     y="0"
-     xlink:href="#hover-top"
-     id="hover-left"
-     transform="matrix(0,-0.50000006,1,0,37.999972,151.00002)"
-     width="100%"
-     height="100%" />
-  <use
-     x="0"
-     y="0"
-     xlink:href="#hover-top"
-     id="hover-right"
-     transform="matrix(0,0.50000002,-1,0,230.00003,16.999984)"
-     width="100%"
-     height="100%" />
-  <use
-     x="0"
-     y="0"
-     xlink:href="#hover-top"
-     id="hover-bottom"
-     transform="matrix(1,0,0,-1,-2.6708e-5,168.00003)"
-     width="100%"
-     height="100%" />
-  <use
-     x="0"
-     y="0"
-     xlink:href="#hover-topleft"
-     id="hover-bottomleft"
-     transform="matrix(1,0,0,-1,-4.7e-7,168)"
-     width="100%"
-     height="100%" />
-  <use
-     x="0"
-     y="0"
-     xlink:href="#hover-topleft"
-     id="hover-bottomright"
-     transform="rotate(-180,134,84)"
-     width="100%"
-     height="100%" />
-  <rect
-     style="fill:#d39832;stroke-width:0.31622776"
-     height="0.1"
-     width="2"
-     y="66"
-     x="133"
-     id="hover-hint-top-margin" />
-  <rect
-     style="fill:#d39832;stroke-width:0.2236068"
-     height="0.1"
-     width="2"
-     y="163.89999"
-     x="-84"
-     transform="rotate(-90)"
-     id="hover-hint-right-margin" />
-  <rect
-     style="fill:#d39832;stroke-width:0.2236068"
-     height="0.1"
-     width="2"
-     y="104"
-     x="-85"
-     transform="rotate(-90)"
-     id="hover-hint-left-margin" />
-  <rect
-     style="fill:#d39832;stroke-width:0.18257421"
-     id="hover-hint-bottom-margin"
-     x="133"
-     y="101.9"
-     width="2"
-     height="0.1" />
-  <path
-     style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:0.70710599"
-     inkscape:connector-curvature="0"
-     d="m 110.00001,27.00002 v 23.999963 h 48.00001 V 27.00002 Z"
-     class="ColorScheme-Highlight"
-     id="normal-center" />
-  <g
-     transform="translate(-81.139996,-803.86)"
-     id="normal-topleft"
-     style="opacity:1">
-    <path
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       transform="translate(81.139996,758.86)"
-       id="path2151-9-5" />
-    <path
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.25000095"
-       d="m 190.14,824.86 c -2.77,0 -5,2.23 -5,5 h 5 z"
-       id="path10-91-9-7"
-       inkscape:connector-curvature="0" />
-  </g>
-  <g
-     transform="matrix(0.3664122,0,0,0.99999999,40.330392,-803.85997)"
-     id="normal-top"
-     style="opacity:1">
-    <path
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.11803651"
-       inkscape:connector-curvature="0"
-       id="path13-26-1-3"
-       d="M 190.14,824.85998 V 829.86 h 131 v -5.00002 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       id="path2149-9-6"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237" />
-  </g>
-  <g
-     style="opacity:1"
-     id="normal-topright"
-     transform="matrix(-0.99999999,0,0,0.99999999,349.14004,-803.86)">
-    <path
-       id="path2794-2"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path2796-5"
-       d="m 190.14,824.86005 c -2.76998,0 -4.99996,2.22998 -4.99996,4.99995 H 190.14 Z"
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.24998844" />
-  </g>
-  <g
-     style="opacity:1"
-     id="normal-left"
-     transform="matrix(0,-0.18320614,0.99999999,0,-720.85998,85.834746)">
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,824.85999 V 829.86 h 131 v -5.00001 z"
-       id="path2824-8"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.1180352" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path2826-2"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="normal-right"
-     transform="matrix(0,0.1832061,-0.99999999,0,988.85995,-7.8348339)">
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,824.85996 V 829.86 h 131 v -5.00004 z"
-       id="path2812-5"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.11803877" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path2814-6"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="normal-bottom"
-     transform="matrix(0.3664122,0,0,-0.99999999,40.330382,881.85989)">
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,824.8599 v 5.0001 h 131 v -5.0001 z"
-       id="path2818-7"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.11804557" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path2820-5"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="normal-bottomleft"
-     transform="matrix(0.99999999,0,0,-0.99999999,-81.140016,881.85989)">
-    <path
-       id="path2806-9"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path2808-3"
-       d="m 190.14,824.86002 c -2.76999,0 -4.99998,2.22999 -4.99998,4.99998 H 190.14 Z"
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.24999523" />
-  </g>
-  <g
-     style="opacity:1"
-     id="normal-bottomright"
-     transform="rotate(180,174.56999,440.92997)">
-    <path
-       id="path2800-1"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path2802-8"
-       d="m 190.14,824.85994 c -2.77004,0 -5.00006,2.23003 -5.00006,5.00006 H 190.14 Z"
-       style="color:#e78646;opacity:0.1;fill:#f4f0eb;stroke-width:1.25001502" />
-  </g>
-  <path
-     style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.70710599;fill-opacity:1"
-     inkscape:connector-curvature="0"
-     d="m 110,162.99999 v 23.99996 h 48 v -23.99996 z"
-     class="ColorScheme-Highlight"
-     id="pressed-center" />
-  <g
-     transform="translate(-81.139996,-667.86)"
-     id="pressed-topleft"
-     style="opacity:1">
-    <path
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       transform="translate(81.139996,758.86)"
-       id="path2151-9-5-9" />
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25;fill-opacity:1"
-       d="m 190.14,824.86 c -2.77,0 -5,2.23 -5,5 h 5 z"
-       id="path10-91-9-7-7"
-       inkscape:connector-curvature="0" />
-  </g>
-  <g
-     transform="matrix(0.3664122,0,0,0.99999999,40.33038,-667.85997)"
-     id="pressed-top"
-     style="opacity:1">
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.11803663;fill-opacity:1"
-       inkscape:connector-curvature="0"
-       id="path13-26-1-3-6"
-       d="M 190.14,824.85998 V 829.86 h 131 v -5.00002 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       id="path2149-9-6-2"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237" />
-  </g>
-  <g
-     style="opacity:1"
-     id="pressed-topright"
-     transform="matrix(-0.99999999,0,0,0.99999999,349.14004,-667.86)">
-    <path
-       id="path2794-2-7"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path2796-5-7"
-       d="m 190.14,824.86001 c -2.77,0 -5,2.23 -5,4.99999 h 5 z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.24999833;fill-opacity:1" />
-  </g>
-  <g
-     style="opacity:1"
-     id="pressed-left"
-     transform="matrix(0,-0.18320614,0.99999999,0,-720.85997,221.83472)">
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,824.85998 V 829.86 h 131 v -5.00002 z"
-       id="path2824-8-5"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.11803675;fill-opacity:1" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path2826-2-7"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="pressed-right"
-     transform="matrix(0,0.1832061,-0.99999999,0,988.85991,128.16514)">
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,824.85992 V 829.86 h 131 v -5.00008 z"
-       id="path2812-5-0"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.1180433;fill-opacity:1" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path2814-6-9"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="pressed-bottom"
-     transform="matrix(0.3664122,0,0,-0.99999999,40.33038,1017.8599)">
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,824.85991 V 829.86 h 131 v -5.00009 z"
-       id="path2818-7-0"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.11804438;fill-opacity:1" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path2820-5-9"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="pressed-bottomleft"
-     transform="matrix(0.99999999,0,0,-0.99999999,-81.140016,1017.8599)">
-    <path
-       id="path2806-9-9"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path2808-3-3"
-       d="m 190.14,824.85991 c -2.76999,0 -4.99998,2.23004 -4.99998,5.00009 H 190.14 Z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25000894;fill-opacity:1" />
-  </g>
-  <g
-     style="opacity:1"
-     id="pressed-bottomright"
-     transform="rotate(180,174.56998,508.92995)">
-    <path
-       id="path2800-1-0"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path2802-8-6"
-       d="m 190.14,824.8599 c -2.77003,0 -5.00004,2.23004 -5.00004,5.0001 H 190.14 Z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.2500174;fill-opacity:1" />
-  </g>
-  <path
-     style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.70710599;fill-opacity:1"
-     inkscape:connector-curvature="0"
-     d="m 110.00004,117 v 23.99997 h 48 V 117 Z"
-     class="ColorScheme-Highlight"
-     id="focus-center" />
-  <g
-     transform="translate(-81.139996,-713.86)"
-     id="focus-topleft"
-     style="opacity:1">
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25000024;fill-opacity:1"
-       d="m 190.14,824.86 c -2.77,0 -5,2.23 -5,5 h 5 z"
-       id="path5203"
-       inkscape:connector-curvature="0" />
-    <path
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       transform="translate(81.139996,758.86)"
-       id="path2151-0" />
-    <path
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25;fill-opacity:1"
-       d="m 109,66 c -2.77,0 -5,2.23 -5,5 h 2 c 0,-1.662 1.338,-3 3,-3 z"
-       transform="translate(81.139996,758.86)"
-       id="path10-91-3" />
-    <path
-       inkscape:connector-curvature="0"
-       id="path4405-2"
-       d="m 190.14,826.86 c -1.662,0 -3,1.338 -3,3 h 3 z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.75000012;fill-opacity:1" />
-  </g>
-  <g
-     transform="matrix(0.3664122,0,0,0.99999999,40.330412,-713.85997)"
-     id="focus-top"
-     style="opacity:1">
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;fill-opacity:1"
-       inkscape:connector-curvature="0"
-       id="path13-26-3"
-       d="m 190.14,825.86 v 4 h 131 v -4 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       id="path2149-1"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237" />
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.70711237;fill-opacity:1"
-       inkscape:connector-curvature="0"
-       id="path4403-3"
-       d="m 190.14,824.85994 v 2.00003 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-  </g>
-  <g
-     style="opacity:1"
-     id="focus-topright"
-     transform="matrix(-0.99999999,0,0,0.99999999,349.14,-713.86)">
-    <path
-       inkscape:connector-curvature="0"
-       id="path5205"
-       d="m 190.14,824.86001 c -2.77,0 -4.99999,2.22999 -4.99999,4.99999 H 190.14 Z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.24999809;fill-opacity:1" />
-    <path
-       id="path5070"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       id="path5072"
-       transform="translate(81.139996,758.86)"
-       d="m 109,66 c -2.77,0 -5,2.23 -5,5 h 2 c 0,-1.662 1.338,-3 3,-3 z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25;fill-opacity:1"
-       inkscape:connector-curvature="0" />
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.75000012;fill-opacity:1"
-       d="m 190.14,826.86 c -1.662,0 -3,1.338 -3,3 h 3 z"
-       id="path5074"
-       inkscape:connector-curvature="0" />
-  </g>
-  <g
-     style="opacity:1"
-     id="focus-left"
-     transform="matrix(0,-0.18320614,0.99999999,0,-720.85998,175.83481)">
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,825.86 v 4 h 131 v -4 z"
-       id="path5062"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;fill-opacity:1" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path5064"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,824.85994 v 2.00003 h 131 v -2.00003 z"
-       id="path5066"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.70711237;fill-opacity:1" />
-  </g>
-  <g
-     style="opacity:1"
-     id="focus-right"
-     transform="matrix(0,0.1832061,-0.99999999,0,988.85991,82.165156)">
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,825.86 v 4 h 131 v -4 z"
-       id="path5030"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;fill-opacity:1" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path5032"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,824.85994 v 2.00003 h 131 v -2.00003 z"
-       id="path5034"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.70711237;fill-opacity:1" />
-  </g>
-  <g
-     style="opacity:1"
-     id="focus-bottom"
-     transform="matrix(0.3664122,0,0,-0.99999999,40.330382,971.85992)">
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,825.86 v 4 h 131 v -4 z"
-       id="path5046"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;fill-opacity:1" />
-    <path
-       style="color:#e78646;opacity:1;fill:none;stroke-width:0.70711237"
-       inkscape:connector-curvature="0"
-       id="path5048"
-       d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
-       class="ColorScheme-Highlight" />
-    <path
-       class="ColorScheme-Highlight"
-       d="m 190.14,824.85994 v 2.00003 h 131 v -2.00003 z"
-       id="path5050"
-       inkscape:connector-curvature="0"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.70711237;fill-opacity:1" />
-  </g>
-  <g
-     style="opacity:1"
-     id="focus-bottomleft"
-     transform="matrix(0.99999999,0,0,-0.99999999,-81.139996,971.85992)">
-    <path
-       inkscape:connector-curvature="0"
-       id="path5207"
-       d="m 190.14,824.85993 c -2.77004,0 -5.00007,2.23003 -5.00007,5.00007 H 190.14 Z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25001812;fill-opacity:1" />
-    <path
-       id="path5054"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       id="path5056"
-       transform="translate(81.139996,758.86)"
-       d="m 109,66 c -2.77,0 -5,2.23 -5,5 h 2 c 0,-1.662 1.338,-3 3,-3 z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25;fill-opacity:1"
-       inkscape:connector-curvature="0" />
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.75000012;fill-opacity:1"
-       d="m 190.14,826.86 c -1.662,0 -3,1.338 -3,3 h 3 z"
-       id="path5058"
-       inkscape:connector-curvature="0" />
-  </g>
-  <g
-     style="opacity:1"
-     id="focus-bottomright"
-     transform="rotate(180,174.57,485.92997)">
-    <path
-       inkscape:connector-curvature="0"
-       id="path5209"
-       d="m 190.14,824.85994 c -2.77003,0 -5.00006,2.23003 -5.00006,5.00006 H 190.14 Z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25001514;fill-opacity:1" />
-    <path
-       id="path5038"
-       transform="translate(81.139996,758.86)"
-       d="m 109,65 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
-       style="color:#e78646;opacity:1;fill:none;stroke-width:1.5"
-       inkscape:connector-curvature="0" />
-    <path
-       id="path5040"
-       transform="translate(81.139996,758.86)"
-       d="m 109,66 c -2.77,0 -5,2.23 -5,5 h 2 c 0,-1.662 1.338,-3 3,-3 z"
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:1.25;fill-opacity:1"
-       inkscape:connector-curvature="0" />
-    <path
-       style="color:#e78646;opacity:1;fill:#ff9955;stroke-width:0.75000012;fill-opacity:1"
-       d="m 190.14,826.86 c -1.662,0 -3,1.338 -3,3 h 3 z"
-       id="path5042"
-       inkscape:connector-curvature="0" />
-  </g>
-  <rect
-     style="fill:#d39832;stroke-width:0.31622776"
-     height="0.1"
-     width="1.9999999"
-     y="111"
-     x="133"
-     id="focus-hint-top-margin" />
-  <rect
-     style="fill:#d39832;stroke-width:0.22360681"
-     height="0.1"
-     width="2"
-     y="163.89999"
-     x="-129"
-     transform="rotate(-90)"
-     id="focus-hint-right-margin" />
-  <rect
-     style="fill:#d39832;stroke-width:0.22360681"
-     height="0.1"
-     width="1.9999999"
-     y="104"
-     x="-130"
-     transform="rotate(-90)"
-     id="focus-hint-left-margin" />
-  <rect
-     style="fill:#d39832;stroke-width:0.18257421"
-     id="focus-hint-bottom-margin"
-     x="133"
-     y="146.89999"
-     width="1.9999999"
-     height="0.1" />
-  <g
-     id="toolbutton-hover-right"
-     transform="matrix(-1.2000002,0,0,0.99999999,337.2,66.999988)"
-     style="stroke-width:1.11803436">
-    <path
-       style="opacity:0.15;fill:#f4f0eb;stroke-width:1.00000012"
-       d="m 362,-53 v 32 h 2 2 v -32 h -2 z"
-       transform="matrix(-1.2500006,0,0,1,503.50021,72.999979)"
-       id="path120-68"
-       inkscape:connector-curvature="0" />
-  </g>
-  <g
-     id="toolbutton-hover-bottomright"
-     transform="matrix(1.200008,0,0,1.200008,229.19967,-1135.6404)"
-     style="stroke-width:1.25">
-    <g
-       transform="matrix(-1,0,0,1,44,993.36)"
-       id="g129-4"
-       style="stroke-width:1.25">
-      <path
-         style="opacity:0.15;fill:#f4f0eb;stroke-width:1"
-         d="m 362,-20 v 2 2 c 2.216,0 4,-1.784 4,-4 h -2 z"
-         transform="matrix(-1.25,0,0,1.25,457.49998,77.999987)"
-         id="path1145-3"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-hover-left"
-     transform="matrix(1.2000013,0,0,0.99999999,180.79992,66.999988)"
-     style="stroke-width:1.11803401">
-    <path
-       style="opacity:0.15;fill:#f4f0eb;stroke-width:1"
-       d="m 324,-53 v 32 h 2 2 v -32 h -2 z"
-       transform="matrix(1.25,0,0,1,-358.99998,72.999979)"
-       id="path132-9"
-       inkscape:connector-curvature="0" />
-  </g>
-  <rect
-     transform="rotate(-90)"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1"
-     id="toolbutton-hover-hint-left-margin"
-     width="1.9999999"
-     height="4"
-     x="-105"
-     y="236" />
-  <g
-     style="fill:#58525a;stroke-width:1.32360542"
-     id="toolbutton-hover-bottom"
-     transform="matrix(0.99999999,0,0,0.85618573,237.99999,-775.87851)">
-    <g
-       style="stroke-width:1.32360542"
-       transform="translate(-48,994.36)"
-       id="g141-0">
-      <path
-         style="opacity:0.15;fill:#f4f0eb;stroke-width:0.99998945"
-         d="m 329,-20 v 2 2 h 32 v -2 -2 z"
-         transform="matrix(1,0,0,1.7519682,-275.99999,87.039331)"
-         id="path137-6"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-hover-bottomleft"
-     transform="matrix(1.200008,0,0,1.200008,238.39996,-1135.6404)"
-     style="stroke-width:1.25">
-    <g
-       transform="translate(-2,993.36)"
-       id="g148-9"
-       style="stroke-width:1.25">
-      <path
-         style="opacity:0.15;fill:#f4f0eb;stroke-width:1"
-         d="m 324,-20 c 0,2.216 1.784,4 4,4 v -2 -2 h -2 z"
-         transform="matrix(1.25,0,0,1.25,-404.99998,77.999987)"
-         id="path1147-26"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-hover-top"
-     transform="matrix(0.99999999,0,0,1.1999919,237.99999,-1126.4238)"
-     style="stroke-width:1.11803401">
-    <g
-       transform="translate(-48,988.36)"
-       id="g157-4"
-       style="stroke-width:1.11803401">
-      <path
-         style="opacity:0.15;fill:#f4f0eb;stroke-width:1"
-         d="m 329,-58 v 2 2 h 32 v -2 -2 z"
-         transform="matrix(1,0,0,1.25,-275.99999,89.499974)"
-         id="path151-95"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-hover-topleft"
-     transform="matrix(2.0000071,0,0,2.0000071,235.99997,-1934.7272)"
-     style="stroke-width:0.75001276">
-    <g
-       transform="translate(-2,993.36)"
-       id="g166-8"
-       style="stroke-width:0.75001276">
-      <path
-         style="opacity:0.15;fill:#f4f0eb;stroke-width:1.00002003"
-         d="m 328,-58 c -2.21599,0 -4,1.784015 -4,4 h 2 2 v -2 z"
-         transform="matrix(0.74999777,0,0,0.74999777,-240.99926,57.499899)"
-         id="path1149-71"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-hover-topright"
-     transform="matrix(1.1999916,0,0,1.1999916,229.20032,-1126.4235)"
-     style="stroke-width:1.2500006">
-    <g
-       transform="matrix(-1,0,0,1,44,993.36)"
-       id="g175-2"
-       style="stroke-width:1.2500006">
-      <path
-         style="opacity:0.15;fill:#f4f0eb;stroke-width:1"
-         d="m 362,-58 v 2 2 h 2 2 c 0,-2.215995 -1.784,-4 -4,-4 z"
-         transform="matrix(-1.2500006,0,0,1.2500006,457.50022,84.500001)"
-         id="path1151-7"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <path
-     inkscape:connector-curvature="0"
-     style="opacity:0.15;fill:#f4f0eb;stroke-width:0.99999994"
-     id="toolbutton-hover-center"
-     d="M 274.99999,118.99997 V 86.999994 h -32 v 31.999976 z" />
-  <rect
-     y="80.000023"
-     x="258"
-     height="4"
-     width="1.9999999"
-     id="toolbutton-hover-hint-top-margin"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" />
-  <rect
-     y="278"
-     x="-104.00002"
-     height="4"
-     width="1.9999999"
-     id="toolbutton-hover-hint-right-margin"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1"
-     transform="rotate(-90)" />
-  <rect
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1"
-     id="toolbutton-hover-hint-bottom-margin"
-     width="1.9999999"
-     height="4"
-     x="258"
-     y="122" />
-  <g
-     id="toolbutton-pressed-right"
-     transform="matrix(-1.2000009,0,0,0.99999999,392.20005,66.999878)"
-     style="stroke-width:1.11803436">
-    <path
-       style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1.00000012"
-       d="m 417,-53 v 32 h 2 2 v -32 h -2 z"
-       transform="matrix(-1.2500006,0,0,1,572.25026,73.000087)"
-       id="path120-68-2"
-       inkscape:connector-curvature="0" />
-  </g>
-  <g
-     id="toolbutton-pressed-bottomright"
-     transform="matrix(1.1999983,0,0,1.1999983,284.20006,-1135.6304)"
-     style="stroke-width:1.25">
-    <g
-       transform="matrix(-1,0,0,1,44,993.36)"
-       id="g129-4-1"
-       style="stroke-width:1.25">
-      <path
-         style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1"
-         d="m 417,-20 v 2 2 c 2.216,0 4,-1.784 4,-4 h -2 z"
-         transform="matrix(-1.25,0,0,1.25,526.24999,78.000112)"
-         id="path1145-3-0"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-pressed-left"
-     transform="matrix(1.2000017,0,0,0.99999999,235.79991,66.999878)"
-     style="stroke-width:1.11803401">
-    <path
-       style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1"
-       d="m 379,-53 v 32 h 2 2 v -32 h -2 z"
-       transform="matrix(1.25,0,0,1,-427.74999,73.000087)"
-       id="path132-9-1"
-       inkscape:connector-curvature="0" />
-  </g>
-  <rect
-     transform="rotate(-90)"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1"
-     id="toolbutton-pressed-hint-left-margin"
-     width="1.9999999"
-     height="4"
-     x="-104"
-     y="291" />
-  <g
-     style="fill:#58525a;stroke-width:1.32360542"
-     id="toolbutton-pressed-bottom"
-     transform="matrix(0.99999999,0,0,0.85618574,293,-775.87864)">
-    <g
-       style="stroke-width:1.32360542"
-       transform="translate(-48,994.36)"
-       id="g141-0-9">
-      <path
-         style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:0.99998945"
-         d="m 384,-20 v 2 2 h 32 v -2 -2 z"
-         transform="matrix(1,0,0,1.7519682,-331,87.039471)"
-         id="path137-6-4"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-pressed-bottomleft"
-     transform="matrix(1.2000016,0,0,1.2000016,293.39999,-1135.6339)"
-     style="stroke-width:1.25">
-    <g
-       transform="translate(-2,993.36)"
-       id="g148-9-0"
-       style="stroke-width:1.25">
-      <path
-         style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1"
-         d="m 379,-20 c 0,2.216 1.784,4 4,4 v -2 -2 h -2 z"
-         transform="matrix(1.25,0,0,1.25,-473.74999,78.000112)"
-         id="path1147-26-9"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-pressed-top"
-     transform="matrix(0.99999999,0,0,1.1999919,293,-1126.424)"
-     style="stroke-width:1.11803401">
-    <g
-       transform="translate(-48,988.36)"
-       id="g157-4-7"
-       style="stroke-width:1.11803401">
-      <path
-         style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1"
-         d="m 384,-58 v 2 2 h 32 v -2 -2 z"
-         transform="matrix(1,0,0,1.25,-331,89.500087)"
-         id="path151-95-7"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-pressed-topleft"
-     transform="matrix(2.0000048,0,0,2.0000048,290.99999,-1934.7249)"
-     style="stroke-width:0.75001276">
-    <g
-       transform="translate(-2,993.36)"
-       id="g166-8-1"
-       style="stroke-width:0.75001276">
-      <path
-         style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1.00002003"
-         d="m 383,-58 c -2.21599,0 -4,1.784015 -4,4 h 2 2 v -2 z"
-         transform="matrix(0.74999777,0,0,0.74999777,-282.24915,57.499899)"
-         id="path1149-71-5"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <g
-     id="toolbutton-pressed-topright"
-     transform="matrix(1.1999916,0,0,1.1999916,284.20034,-1126.4236)"
-     style="stroke-width:1.2500006">
-    <g
-       transform="matrix(-1,0,0,1,44,993.36)"
-       id="g175-2-7"
-       style="stroke-width:1.2500006">
-      <path
-         style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:1"
-         d="m 417,-58 v 2 2 h 2 2 c 0,-2.215995 -1.784,-4 -4,-4 z"
-         transform="matrix(-1.2500006,0,0,1.2500006,526.25027,84.500126)"
-         id="path1151-7-7"
-         inkscape:connector-curvature="0" />
-    </g>
-  </g>
-  <path
-     inkscape:connector-curvature="0"
-     style="opacity:0.05;fill:#f4f0eb;fill-opacity:1;stroke-width:0.99999994"
-     id="toolbutton-pressed-center"
-     d="M 330,118.99987 V 86.999884 h -32 v 31.999986 z" />
-  <rect
-     y="80"
-     x="313"
-     height="4"
-     width="1.9999999"
-     id="toolbutton-pressed-hint-top-margin"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" />
-  <rect
-     y="333"
-     x="-103"
-     height="4"
-     width="1.9999999"
-     id="toolbutton-pressed-hint-right-margin"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1"
-     transform="rotate(-90)" />
-  <rect
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1"
-     id="toolbutton-pressed-hint-bottom-margin"
-     width="1.9999999"
-     height="4"
-     x="313"
-     y="122" />
-  <rect
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.00000846"
-     id="normal-hint-bottom-margin"
-     width="2"
-     height="6.0001016"
-     x="133"
-     y="51.999897" />
-  <rect
-     y="20"
-     x="133"
-     height="6"
-     width="2"
-     id="normal-hint-top-margin"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1" />
-  <rect
-     transform="rotate(-90)"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.99999803"
-     id="normal-hint-left-margin"
-     width="2"
-     height="5.9999771"
-     x="-39.999928"
-     y="103.00002" />
-  <rect
-     y="158.99995"
-     x="-40"
-     height="6.0000415"
-     width="2"
-     id="normal-hint-right-margin"
-     style="fill:#446838;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.00000346"
-     transform="rotate(-90)" />
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sunshine Plasma style: widgets/button. Original artwork, generated by scripts/make_theme.py. License GPL-3.0-or-later. -->
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="480" height="106" viewBox="0 0 480 106">
+<defs><style type="text/css" id="current-color-scheme">.ColorScheme-Text{color:#f4f0eb;stop-color:#f4f0eb;}.ColorScheme-Background{color:#151729;stop-color:#151729;}.ColorScheme-Highlight{color:#a05018;stop-color:#a05018;}.ColorScheme-HighlightedText{color:#ffffff;stop-color:#ffffff;}.ColorScheme-PositiveText{color:#8bbe76;stop-color:#8bbe76;}.ColorScheme-NeutralText{color:#e5c07b;stop-color:#e5c07b;}.ColorScheme-NegativeText{color:#f08086;stop-color:#f08086;}.ColorScheme-ButtonBackground{color:#24202a;stop-color:#24202a;}.ColorScheme-ButtonText{color:#f4f0eb;stop-color:#f4f0eb;}.ColorScheme-ButtonHover{color:#ffd27a;stop-color:#ffd27a;}.ColorScheme-ButtonFocus{color:#f5a442;stop-color:#f5a442;}.ColorScheme-ViewBackground{color:#0b1020;stop-color:#0b1020;}.ColorScheme-ViewText{color:#f4f0eb;stop-color:#f4f0eb;}.ColorScheme-ViewHover{color:#ffd27a;stop-color:#ffd27a;}.ColorScheme-ViewFocus{color:#f5a442;stop-color:#f5a442;}</style><radialGradient id="grad1" gradientUnits="userSpaceOnUse" cx="452" cy="56" r="8" fx="452" fy="56"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient><linearGradient id="grad2" gradientUnits="userSpaceOnUse" x1="4" y1="78" x2="4" y2="70"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient><radialGradient id="grad3" gradientUnits="userSpaceOnUse" cx="40" cy="78" r="8" fx="40" fy="78"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient><linearGradient id="grad4" gradientUnits="userSpaceOnUse" x1="60" y1="70" x2="52" y2="70"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient><linearGradient id="grad5" gradientUnits="userSpaceOnUse" x1="100" y1="70" x2="108" y2="70"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient><radialGradient id="grad6" gradientUnits="userSpaceOnUse" cx="120" cy="70" r="8" fx="120" fy="70"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient><linearGradient id="grad7" gradientUnits="userSpaceOnUse" x1="124" y1="70" x2="124" y2="78"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient><radialGradient id="grad8" gradientUnits="userSpaceOnUse" cx="160" cy="70" r="8" fx="160" fy="70"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.565" stop-color="#000000" stop-opacity="0"/><stop offset="0.625" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.756" stop-color="#000000" stop-opacity="0.118"/><stop offset="0.887" stop-color="#000000" stop-opacity="0.034"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient></defs>
+<g id="normal-topleft"><rect x="4" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M4,10 L4,10 A6,6 0 0 1 10,4 L10,4 L10,5 L10,5 A5,5 0 0 0 5,10 L5,10 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-topleft"><rect x="14" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M14,10 L14,10 A6,6 0 0 1 20,4 L20,4 L20,10 Z" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-top"><rect x="24" y="4" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="24" y="4" width="18" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-top"><rect x="46" y="4" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="46" y="4" width="18" height="6" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-topright"><rect x="68" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M74,10 L74,10 A6,6 0 0 0 68,4 L68,4 L68,5 L68,5 A5,5 0 0 1 73,10 L73,10 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-topright"><rect x="78" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M84,10 L84,10 A6,6 0 0 0 78,4 L78,4 L78,10 Z" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-left"><rect x="88" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="88" y="4" width="1" height="18" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-left"><rect x="98" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="98" y="4" width="6" height="18" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-center"><rect x="108" y="4" width="18" height="18" fill="#000000" fill-opacity="0"/><rect x="108" y="4" width="18" height="18" class="ColorScheme-ButtonBackground" fill="currentColor" fill-opacity="1"/></g>
+<g id="mask-normal-center"><rect x="130" y="4" width="18" height="18" fill="#000000" fill-opacity="0"/><rect x="130" y="4" width="18" height="18" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-right"><rect x="152" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="157" y="4" width="1" height="18" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-right"><rect x="162" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="162" y="4" width="6" height="18" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-bottomleft"><rect x="172" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M172,4 L172,4 A6,6 0 0 0 178,10 L178,10 L178,9 L178,9 A5,5 0 0 1 173,4 L173,4 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-bottomleft"><rect x="182" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M182,4 L182,4 A6,6 0 0 0 188,10 L188,10 L188,4 Z" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-bottom"><rect x="192" y="4" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="192" y="9" width="18" height="1" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-bottom"><rect x="214" y="4" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="214" y="4" width="18" height="6" fill="#000000" fill-opacity="1"/></g>
+<g id="normal-bottomright"><rect x="236" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M242,4 L242,4 A6,6 0 0 1 236,10 L236,10 L236,9 L236,9 A5,5 0 0 0 241,4 L241,4 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.42"/></g>
+<g id="mask-normal-bottomright"><rect x="246" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M252,4 L252,4 A6,6 0 0 1 246,10 L246,10 L246,4 Z" fill="#000000" fill-opacity="1"/></g>
+<rect id="normal-hint-top-margin" x="256" y="4" width="2" height="6" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-bottom-margin" x="262" y="4" width="2" height="6" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-left-margin" x="268" y="4" width="6" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-right-margin" x="278" y="4" width="6" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-compose-over-border" x="288" y="4" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="pressed-topleft"><rect x="296" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M296,10 L296,10 A6,6 0 0 1 302,4 L302,4 L302,5 L302,5 A5,5 0 0 0 297,10 L297,10 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-topleft"><rect x="306" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M306,10 L306,10 A6,6 0 0 1 312,4 L312,4 L312,10 Z" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-top"><rect x="316" y="4" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="316" y="4" width="18" height="1" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-top"><rect x="338" y="4" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="338" y="4" width="18" height="6" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-topright"><rect x="360" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M366,10 L366,10 A6,6 0 0 0 360,4 L360,4 L360,5 L360,5 A5,5 0 0 1 365,10 L365,10 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-topright"><rect x="370" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M376,10 L376,10 A6,6 0 0 0 370,4 L370,4 L370,10 Z" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-left"><rect x="380" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="380" y="4" width="1" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-left"><rect x="390" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="390" y="4" width="6" height="18" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-center"><rect x="400" y="4" width="18" height="18" fill="#000000" fill-opacity="0"/><rect x="400" y="4" width="18" height="18" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/></g>
+<g id="mask-pressed-center"><rect x="422" y="4" width="18" height="18" fill="#000000" fill-opacity="0"/><rect x="422" y="4" width="18" height="18" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-right"><rect x="444" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="449" y="4" width="1" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-right"><rect x="454" y="4" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="454" y="4" width="6" height="18" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-bottomleft"><rect x="464" y="4" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M464,4 L464,4 A6,6 0 0 0 470,10 L470,10 L470,9 L470,9 A5,5 0 0 1 465,4 L465,4 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-bottomleft"><rect x="4" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M4,26 L4,26 A6,6 0 0 0 10,32 L10,32 L10,26 Z" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-bottom"><rect x="14" y="26" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="14" y="31" width="18" height="1" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-bottom"><rect x="36" y="26" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="36" y="26" width="18" height="6" fill="#000000" fill-opacity="1"/></g>
+<g id="pressed-bottomright"><rect x="58" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M64,26 L64,26 A6,6 0 0 1 58,32 L58,32 L58,31 L58,31 A5,5 0 0 0 63,26 L63,26 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.95"/></g>
+<g id="mask-pressed-bottomright"><rect x="68" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M74,26 L74,26 A6,6 0 0 1 68,32 L68,32 L68,26 Z" fill="#000000" fill-opacity="1"/></g>
+<rect id="pressed-hint-top-margin" x="78" y="26" width="2" height="6" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-bottom-margin" x="84" y="26" width="2" height="6" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-left-margin" x="90" y="26" width="6" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-right-margin" x="100" y="26" width="6" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-compose-over-border" x="110" y="26" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="hover-topleft"><rect x="118" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M118,32 L118,32 A6,6 0 0 1 124,26 L124,26 L124,27 L124,27 A5,5 0 0 0 119,32 L119,32 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-top"><rect x="128" y="26" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="128" y="26" width="18" height="1" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-topright"><rect x="150" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M156,32 L156,32 A6,6 0 0 0 150,26 L150,26 L150,27 L150,27 A5,5 0 0 1 155,32 L155,32 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-left"><rect x="160" y="26" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="160" y="26" width="1" height="18" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-center"><rect x="170" y="26" width="18" height="18" fill="#000000" fill-opacity="0"/></g>
+<g id="hover-right"><rect x="192" y="26" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="197" y="26" width="1" height="18" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-bottomleft"><rect x="202" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M202,26 L202,26 A6,6 0 0 0 208,32 L208,32 L208,31 L208,31 A5,5 0 0 1 203,26 L203,26 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-bottom"><rect x="212" y="26" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="212" y="31" width="18" height="1" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="hover-bottomright"><rect x="234" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M240,26 L240,26 A6,6 0 0 1 234,32 L234,32 L234,31 L234,31 A5,5 0 0 0 239,26 L239,26 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.9"/></g>
+<rect id="hover-hint-top-margin" x="244" y="26" width="4" height="0.001" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hover-hint-bottom-margin" x="252" y="26" width="4" height="0.001" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hover-hint-left-margin" x="260" y="26" width="0.001" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hover-hint-right-margin" x="265" y="26" width="0.001" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="focus-topleft"><rect x="270" y="26" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M270,34 L270,34 A8,8 0 0 1 278,26 L278,26 L278,28 L278,28 A6,6 0 0 0 272,34 L272,34 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-top"><rect x="282" y="26" width="18" height="8" fill="#000000" fill-opacity="0"/><rect x="282" y="26" width="18" height="2" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-topright"><rect x="304" y="26" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M312,34 L312,34 A8,8 0 0 0 304,26 L304,26 L304,28 L304,28 A6,6 0 0 1 310,34 L310,34 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-left"><rect x="316" y="26" width="8" height="18" fill="#000000" fill-opacity="0"/><rect x="316" y="26" width="2" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-center"><rect x="328" y="26" width="18" height="18" fill="#000000" fill-opacity="0"/></g>
+<g id="focus-right"><rect x="350" y="26" width="8" height="18" fill="#000000" fill-opacity="0"/><rect x="356" y="26" width="2" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-bottomleft"><rect x="362" y="26" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M362,26 L362,26 A8,8 0 0 0 370,34 L370,34 L370,32 L370,32 A6,6 0 0 1 364,26 L364,26 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-bottom"><rect x="374" y="26" width="18" height="8" fill="#000000" fill-opacity="0"/><rect x="374" y="32" width="18" height="2" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="focus-bottomright"><rect x="396" y="26" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M404,26 L404,26 A8,8 0 0 1 396,34 L396,34 L396,32 L396,32 A6,6 0 0 0 402,26 L402,26 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<rect id="focus-hint-top-margin" x="408" y="26" width="4" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="focus-hint-bottom-margin" x="416" y="26" width="4" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="focus-hint-left-margin" x="424" y="26" width="2" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="focus-hint-right-margin" x="430" y="26" width="2" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="toolbutton-hover-topleft"><rect x="436" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M436,32 L436,32 A6,6 0 0 1 442,26 L442,26 L442,32 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><path d="M436,32 L436,32 A6,6 0 0 1 442,26 L442,26 L442,27 L442,27 A5,5 0 0 0 437,32 L437,32 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-top"><rect x="446" y="26" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="446" y="26" width="18" height="6" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><rect x="446" y="26" width="18" height="1" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-topright"><rect x="468" y="26" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M474,32 L474,32 A6,6 0 0 0 468,26 L468,26 L468,32 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><path d="M474,32 L474,32 A6,6 0 0 0 468,26 L468,26 L468,27 L468,27 A5,5 0 0 1 473,32 L473,32 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-left"><rect x="4" y="48" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="4" y="48" width="6" height="18" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><rect x="4" y="48" width="1" height="18" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-center"><rect x="14" y="48" width="18" height="18" fill="#000000" fill-opacity="0"/><rect x="14" y="48" width="18" height="18" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/></g>
+<g id="toolbutton-hover-right"><rect x="36" y="48" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="36" y="48" width="6" height="18" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><rect x="41" y="48" width="1" height="18" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-bottomleft"><rect x="46" y="48" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M46,48 L46,48 A6,6 0 0 0 52,54 L52,54 L52,48 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><path d="M46,48 L46,48 A6,6 0 0 0 52,54 L52,54 L52,53 L52,53 A5,5 0 0 1 47,48 L47,48 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-bottom"><rect x="56" y="48" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="56" y="48" width="18" height="6" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><rect x="56" y="53" width="18" height="1" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<g id="toolbutton-hover-bottomright"><rect x="78" y="48" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M84,48 L84,48 A6,6 0 0 1 78,54 L78,54 L78,48 Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1"/><path d="M84,48 L84,48 A6,6 0 0 1 78,54 L78,54 L78,53 L78,53 A5,5 0 0 0 83,48 L83,48 Z" class="ColorScheme-ButtonHover" fill="currentColor" fill-opacity="0.55"/></g>
+<rect id="toolbutton-hover-hint-top-margin" x="88" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-hover-hint-bottom-margin" x="96" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-hover-hint-left-margin" x="104" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-hover-hint-right-margin" x="112" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="toolbutton-pressed-topleft"><rect x="120" y="48" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M120,54 L120,54 A6,6 0 0 1 126,48 L126,48 L126,54 Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><path d="M120,54 L120,54 A6,6 0 0 1 126,48 L126,48 L126,49 L126,49 A5,5 0 0 0 121,54 L121,54 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-top"><rect x="130" y="48" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="130" y="48" width="18" height="6" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><rect x="130" y="48" width="18" height="1" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-topright"><rect x="152" y="48" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M158,54 L158,54 A6,6 0 0 0 152,48 L152,48 L152,54 Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><path d="M158,54 L158,54 A6,6 0 0 0 152,48 L152,48 L152,49 L152,49 A5,5 0 0 1 157,54 L157,54 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-left"><rect x="162" y="48" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="162" y="48" width="6" height="18" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><rect x="162" y="48" width="1" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-center"><rect x="172" y="48" width="18" height="18" fill="#000000" fill-opacity="0"/><rect x="172" y="48" width="18" height="18" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/></g>
+<g id="toolbutton-pressed-right"><rect x="194" y="48" width="6" height="18" fill="#000000" fill-opacity="0"/><rect x="194" y="48" width="6" height="18" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><rect x="199" y="48" width="1" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-bottomleft"><rect x="204" y="48" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M204,48 L204,48 A6,6 0 0 0 210,54 L210,54 L210,48 Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><path d="M204,48 L204,48 A6,6 0 0 0 210,54 L210,54 L210,53 L210,53 A5,5 0 0 1 205,48 L205,48 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-bottom"><rect x="214" y="48" width="18" height="6" fill="#000000" fill-opacity="0"/><rect x="214" y="48" width="18" height="6" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><rect x="214" y="53" width="18" height="1" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<g id="toolbutton-pressed-bottomright"><rect x="236" y="48" width="6" height="6" fill="#000000" fill-opacity="0"/><path d="M242,48 L242,48 A6,6 0 0 1 236,54 L236,54 L236,48 Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.3"/><path d="M242,48 L242,48 A6,6 0 0 1 236,54 L236,54 L236,53 L236,53 A5,5 0 0 0 241,48 L241,48 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.9"/></g>
+<rect id="toolbutton-pressed-hint-top-margin" x="246" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-pressed-hint-bottom-margin" x="254" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-pressed-hint-left-margin" x="262" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-pressed-hint-right-margin" x="270" y="48" width="4" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="toolbutton-focus-topleft"><rect x="278" y="48" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M278,56 L278,56 A8,8 0 0 1 286,48 L286,48 L286,50 L286,50 A6,6 0 0 0 280,56 L280,56 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-top"><rect x="290" y="48" width="18" height="8" fill="#000000" fill-opacity="0"/><rect x="290" y="48" width="18" height="2" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-topright"><rect x="312" y="48" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M320,56 L320,56 A8,8 0 0 0 312,48 L312,48 L312,50 L312,50 A6,6 0 0 1 318,56 L318,56 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-left"><rect x="324" y="48" width="8" height="18" fill="#000000" fill-opacity="0"/><rect x="324" y="48" width="2" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-center"><rect x="336" y="48" width="18" height="18" fill="#000000" fill-opacity="0"/></g>
+<g id="toolbutton-focus-right"><rect x="358" y="48" width="8" height="18" fill="#000000" fill-opacity="0"/><rect x="364" y="48" width="2" height="18" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-bottomleft"><rect x="370" y="48" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M370,48 L370,48 A8,8 0 0 0 378,56 L378,56 L378,54 L378,54 A6,6 0 0 1 372,48 L372,48 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-bottom"><rect x="382" y="48" width="18" height="8" fill="#000000" fill-opacity="0"/><rect x="382" y="54" width="18" height="2" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<g id="toolbutton-focus-bottomright"><rect x="404" y="48" width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M412,48 L412,48 A8,8 0 0 1 404,56 L404,56 L404,54 L404,54 A6,6 0 0 0 410,48 L410,48 Z" class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1"/></g>
+<rect id="toolbutton-focus-hint-top-margin" x="416" y="48" width="4" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-focus-hint-bottom-margin" x="424" y="48" width="4" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-focus-hint-left-margin" x="432" y="48" width="2" height="4" fill="#ff00ff" fill-opacity="0"/>
+<rect id="toolbutton-focus-hint-right-margin" x="438" y="48" width="2" height="4" fill="#ff00ff" fill-opacity="0"/>
+<g id="shadow-topleft"><rect x="444" y="48" width="8" height="8" fill="#000000" fill-opacity="0"/><rect x="444" y="48" width="8" height="8" fill="url(#grad1)" fill-opacity="1"/></g>
+<g id="shadow-top"><rect x="4" y="70" width="32" height="8" fill="#000000" fill-opacity="0"/><rect x="4" y="70" width="32" height="8" fill="url(#grad2)" fill-opacity="1"/></g>
+<g id="shadow-topright"><rect x="40" y="70" width="8" height="8" fill="#000000" fill-opacity="0"/><rect x="40" y="70" width="8" height="8" fill="url(#grad3)" fill-opacity="1"/></g>
+<g id="shadow-left"><rect x="52" y="70" width="8" height="32" fill="#000000" fill-opacity="0"/><rect x="52" y="70" width="8" height="32" fill="url(#grad4)" fill-opacity="1"/></g>
+<g id="shadow-center"><rect x="64" y="70" width="32" height="32" fill="#000000" fill-opacity="0"/></g>
+<g id="shadow-right"><rect x="100" y="70" width="8" height="32" fill="#000000" fill-opacity="0"/><rect x="100" y="70" width="8" height="32" fill="url(#grad5)" fill-opacity="1"/></g>
+<g id="shadow-bottomleft"><rect x="112" y="70" width="8" height="8" fill="#000000" fill-opacity="0"/><rect x="112" y="70" width="8" height="8" fill="url(#grad6)" fill-opacity="1"/></g>
+<g id="shadow-bottom"><rect x="124" y="70" width="32" height="8" fill="#000000" fill-opacity="0"/><rect x="124" y="70" width="32" height="8" fill="url(#grad7)" fill-opacity="1"/></g>
+<g id="shadow-bottomright"><rect x="160" y="70" width="8" height="8" fill="#000000" fill-opacity="0"/><rect x="160" y="70" width="8" height="8" fill="url(#grad8)" fill-opacity="1"/></g>
+<rect id="shadow-hint-top-margin" x="172" y="70" width="2" height="3" fill="#ff00ff" fill-opacity="0"/>
+<rect id="shadow-hint-bottom-margin" x="178" y="70" width="2" height="3" fill="#ff00ff" fill-opacity="0"/>
+<rect id="shadow-hint-left-margin" x="184" y="70" width="3" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="shadow-hint-right-margin" x="191" y="70" width="3" height="2" fill="#ff00ff" fill-opacity="0"/>
 </svg>
