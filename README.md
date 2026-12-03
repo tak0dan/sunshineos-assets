@@ -12,8 +12,8 @@ The Global Theme includes the current nine-ray Sunshine splash. After installati
 
 ## Licences
 
-Code, configuration and theme SVGs: GPL-3.0-or-later (the Plasma theme carries its own `NOTICE`). Other images (logo art, splash sheets,
-screenshots): [SunshineOS Image License](https://github.com/tak0dan/sunshine-plasma-theme/blob/main/usr/share/licenses/sunshine-plasma-theme/WALLPAPERS-LICENSE);
+Code, configuration and theme SVGs: GPL-3.0-or-later ([LICENSE](LICENSE); the Plasma theme carries its own `NOTICE`). Other images (logo art, splash sheets,
+screenshots): [SunshineOS Image License](IMAGES-LICENSE);
 copies already released under another licence keep it. Third-party material keeps its owners' notices: the Kvantum style follows
 Win11OS-kde by yeyushengfan258 and work by Vince Liuice (GPL-3.0); icons: Fluent icon theme by vinceliuice (GPL-3.0).
 
